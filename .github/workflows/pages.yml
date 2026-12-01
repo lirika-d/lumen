@@ -2,7 +2,7 @@ name: Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, feat/ci-core-hero]
   workflow_dispatch:
 
 permissions:
