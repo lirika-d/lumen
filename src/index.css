@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  /* LUMEN — швейцарский минимализм × люксовая редакционная подача */
+  --color-ink: #0a0a0a;
+  --color-milk: #f5f2ec;
+  --color-graphite: #2b2b2b;
+  --color-warm: #a89f91;
+  --color-line: #d9d4c9;
+  --color-glow: #e8c07a;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply bg-milk font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    background: var(--color-glow);
+    color: var(--color-ink);
+  }
+}
